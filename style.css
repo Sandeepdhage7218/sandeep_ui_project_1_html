@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#container{
+    width: 100%;
+    border: 1px solid green;
+}
+#navbar {
+    display: contents;
+}
+#navbar nav a{
+    justify-content: space-evenly;
+    align-items: center;
+    color: black;
+    margin: 0px 10px;
+   
+    
+}
+#navbar1 nav a{
+    color: brown;
+    text-decoration: none;
+    margin: 0px 30px;
+}
+
+header{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#statement div{
+    background-color: red;
+   text-align: center;
+   
+}
+#brand-text{
+    text-align: center;
+}
+#company{
+   text-align: center;
+}
+h2{
+    text-align: center;
+}
+button{
+    text-align: center;
+    background-color: aqua;
+}
+#button view{
+    text-align: center;
+}
+#updates{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+footer div{
+    border: 1px;
+}
+#recipes{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    color: chocolate;
+    margin: 0px 10px;
+}
+.recipe-child{
+    width: 38%;
+}
+#Brands{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    color: black;
+    margin: 0px 10px;
+}
+.Brands-child{
+    width: 28%;
+}
+
+@media only screen and(min-width:768x){
+    .updates{
+        width: 22%;
+    }
+    .footer div{
+        width: 30%;
+    }
+    
+}
+@media only screen and (min-width:1000x){
+    .navbar{
+        display: block;
+    }
+    
+    .navbar nav a{
+        color: brown;
+        text-decoration: none;
+        margin: 0px 10px;
+    }
+    .navbar1 nav a{
+        color: brown;
+        text-decoration: none;
+        margin: 0px 10px;
+    }
+    .div nav a{
+        color: black;
+        text-decoration: none;
+        margin: 0px 10px;
+    }
+}
